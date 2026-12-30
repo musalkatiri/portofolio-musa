@@ -1,20 +1,28 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portofolio|Musa Alkatiri</title>
+    <meta name="theme-color" content="#f7f5ef">
+    <meta name="description" content="Portofolio Musa Alkatiri, pelajar yang sedang belajar membuat website dengan HTML, CSS, dan JavaScript.">
+    <title>Musa Alkatiri — Portofolio</title>
     <link rel="stylesheet" href="prto.css">
-   
 
     <!-- cdn fontawesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
         integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script>
+        (function () {
+            const savedTheme = localStorage.getItem("portfolio-theme");
+            const systemTheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+            document.documentElement.dataset.theme = savedTheme || systemTheme;
+        })();
+    </script>
 </head>
 
-<body >
+<body>
     <!-- navbar -->
     <nav>
         <div class="logo">      
@@ -22,51 +30,40 @@
         </div>
 
         <div class="menu">
-            <a target="_blank" href="//wa.me/6285811912450"><i class="fa-brands fa-whatsapp"></i> whatsapp</a>
+            <a target="_blank" rel="noopener noreferrer" href="https://wa.me/6285811912450"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
             <a target="_blank" href="mailto:wanabutee@gmail.com">Gmail</a>
-            <a target="_blank" href="https://www.instagram.com/reels/DWTSNpkDPwc/"><i
-                    class="fa-brands fa-instagram"></i> instagram</a>
+            <a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/benkatsir"><i
+                    class="fa-brands fa-instagram"></i> Instagram</a>
+            <button class="theme-toggle" type="button" aria-label="Ganti ke mode gelap" title="Ganti tema">
+                <i class="theme-icon fa-solid fa-moon"></i>
+                <span class="theme-label">Gelap</span>
+            </button>
         </div>
     </nav>
 
     <!-- hero -->
-    <section id="hero" >
+    <section id="hero">
         <div class="kiri">
-            <h1>Hi, My Name Is Musa Alkatiri</h1>
-            <p>I am a web development student specializing in full-stack development. Driven by logic and design, I focus on building efficient backend architectures and responsive user interfaces.</p>
+            <h1>Halo, aku Musa <span>Alkatiri.</span></h1>
+            <p>Aku lagi belajar bikin website yang rapi, responsif, dan nyaman dipakai. Paling sering ngulik HTML, CSS, sama JavaScript—satu proyek kecil setiap kali.</p>
             <div class="button">
-                <a href="#skills"><i class="fa-solid fa-code"></i> Skill</a>
-                <a href="#testimony"><i class="fa-solid fa-pencil"></i> Testimoni</a>
-                <a href="#contact"><i class="fa-solid fa-phone"></i> Contact</a>
+                <a href="#skills"><i class="fa-solid fa-code"></i> Yang kupelajari</a>
+                <a href="#testimony"><i class="fa-solid fa-pencil"></i> Kata mereka</a>
+                <a href="#contact"><i class="fa-solid fa-phone"></i> Sapa aku</a>
             </div>
         </div>
         <div class="kanan">
-            <img src="foto.jpeg" alt="">
+            <img src="Formal School Portrait on Blue-hd.jpg" alt="Musa Alkatiri">
         </div>
     </section>
 
     <!-- skill section -->
     <section id="skills">
-        <h2>My Skills</h2>
-        <p> My Skills
-
-Building modern, responsive, and interactive web experiences.
-
- HTML
-
-Creating clean, semantic, and well-structured web pages.
-
- CSS
-
-Designing responsive, modern, and visually engaging interfaces.
-
- JavaScript
-
-Developing dynamic, interactive, and functional web experiences.
-</p>
+        <h2>Yang lagi kupelajari</h2>
+        <p>Masih proses, tapi ini tools yang lagi sering kupakai buat bikin sesuatu di web.</p>
         <div class="card">
             <div class="item">
-                <img src="musa html.png" alt="">
+                <img src="musa html.png" alt="Logo HTML">
                 <span>HTML</span>
             </div>
             <div class="item">
@@ -74,7 +71,7 @@ Developing dynamic, interactive, and functional web experiences.
                 <span>CSS</span>
             </div>
             <div class="item">
-                <img src="download.png" alt="JS LOGO">
+                <img src="download.png" alt="Logo JavaScript">
                 <span>JAVASCRIPT</span>
             </div>
            
@@ -82,11 +79,11 @@ Developing dynamic, interactive, and functional web experiences.
     </section>
     <!--testimonial section-->
 <section id="testimony">
-    <h2>Kata Klien Saya</h2>
+    <h2>Kata teman-teman</h2>
     <div class="card">
         <div class="testimony-card">
             <div class="profile-image">
-               <img src="k.png" alt="">
+               <img src="k-hd.jpg" alt="Foto Salsa">
             
             </div>
             <div class="profile-info">
@@ -98,7 +95,7 @@ Developing dynamic, interactive, and functional web experiences.
         <div class="testimony-card">
     
             <div class="profile-image">
-                <img src="b.png" alt="Foto client">
+                <img src="b-hd.jpg" alt="Foto Dirham">
             </div>
             <div class="profile-info">
                 <h3>Dirham</h3>
@@ -108,7 +105,7 @@ Developing dynamic, interactive, and functional web experiences.
         </div>
         <div class="testimony-card">
             <div class="profile-image">
-               <img src="g.png" alt="Foto client">
+               <img src="g-hd.jpg" alt="Foto Gussan">
             </div>
             <div class="profile-info">
                 <h3>Gussan</h3>
@@ -118,7 +115,7 @@ Developing dynamic, interactive, and functional web experiences.
         </div>
         <div class="testimony-card">
             <div class="profile-image">
-               <img src="h.png" alt="Foto client">
+               <img src="h-hd.jpg" alt="Foto Dinara">
             </div>
             <div class="profile-info">
                 <h3>Dinara</h3>
@@ -128,7 +125,7 @@ Developing dynamic, interactive, and functional web experiences.
         </div>
         <div class="testimony-card">
             <div class="profile-image">
-               <img src="n.png" alt="Foto client">
+               <img src="n-hd.jpg" alt="Foto Dessy">
             </div>
             <div class="profile-info">
                 <h3>Dessy</h3>
@@ -141,17 +138,17 @@ Developing dynamic, interactive, and functional web experiences.
 
 <!-- contact section -->
     <section id="contact">
-        <h2>Contact me</h2>
-        <p>If you want to contact me, you can contact me through the following social media</p>
+        <h2>Ngobrol, yuk</h2>
+        <p>Punya ide atau mau tanya-tanya? Boleh banget hubungi aku.</p>
         <div class="card">
             <div class="item">
-                <a href="https://www.instagram.com/benkatsir" target="_blank">
+                <a href="https://www.instagram.com/benkatsir" target="_blank" rel="noopener noreferrer">
                     <i class="fa-brands fa-instagram"></i>
                     <span>Instagram</span>
                 </a>
             </div>
             <div class="item">
-                <a href="https://wa.me/62 858 1191 2450" target="_blank">
+                <a href="https://wa.me/6285811912450" target="_blank" rel="noopener noreferrer">
                          <i class="fa-brands fa-whatsapp"></i>
                     <span>WhatsApp</span>
                 </a>
@@ -169,6 +166,27 @@ Developing dynamic, interactive, and functional web experiences.
     
 
 
-</body>
+        <script>
+            const themeToggle = document.querySelector(".theme-toggle");
+            const themeIcon = themeToggle.querySelector(".theme-icon");
+            const themeLabel = themeToggle.querySelector(".theme-label");
+
+            function updateThemeButton() {
+                const isDark = document.documentElement.dataset.theme === "dark";
+                themeIcon.className = isDark ? "theme-icon fa-solid fa-sun" : "theme-icon fa-solid fa-moon";
+                themeLabel.textContent = isDark ? "Terang" : "Gelap";
+                themeToggle.setAttribute("aria-label", isDark ? "Ganti ke mode terang" : "Ganti ke mode gelap");
+            }
+
+            themeToggle.addEventListener("click", () => {
+                const nextTheme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+                document.documentElement.dataset.theme = nextTheme;
+                localStorage.setItem("portfolio-theme", nextTheme);
+                updateThemeButton();
+            });
+
+            updateThemeButton();
+        </script>
+    </body>
 
 </html>
